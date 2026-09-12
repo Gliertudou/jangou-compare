@@ -1,0 +1,97 @@
+/* ============ 全局样式：简约风 ============ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background: #f7f8fa;
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', Arial, sans-serif;
+  color: #333;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 页面容器 */
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 16px 48px;
+}
+
+/* 通用卡片 */
+.app-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  padding: 20px;
+}
+
+/* 卡片标题 */
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2329;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 主色变量 */
+:root {
+  --jg-primary: #2563eb;
+  --jg-bg: #f7f8fa;
+  --jg-radius: 12px;
+}
+
+/* Element Plus 主色覆盖 */
+.el-button--primary {
+  --el-button-bg-color: #2563eb;
+  --el-button-border-color: #2563eb;
+  --el-button-hover-bg-color: #4a83f0;
+  --el-button-hover-border-color: #4a83f0;
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #dcdfe6;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* 分页器居中 */
+.pagination-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* 价格强调色 */
+.price-text {
+  color: #e1251b;
+  font-weight: 600;
+}
+
+/* 响应式：移动端微调 */
+@media (max-width: 768px) {
+  .page-container {
+    padding: 12px 12px 32px;
+  }
+  .app-card {
+    padding: 14px;
+    border-radius: 10px;
+  }
+}
